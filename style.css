@@ -1,0 +1,227 @@
+:root {
+  /* Fundo externo (fora do card) */
+  --bg-outside: #0e0e11;
+
+  /* Fundo do conteúdo */
+  --page-bg: #f5f3ee;
+
+  /* Texto */
+  --text-main: #121214;
+  --text-body: #3f3f46;
+  --text-muted: #6b7280;
+
+  /* Destaques */
+  --accent-red: #ff3b30;
+
+  /* Cores dos “Bom para” */
+  --blue: #2563eb;
+  --pink: #db2777;
+  --red: #ef4444;
+  --orange: #f97316;
+
+  /* Layout */
+  --frame-width: 860px;
+  --radius-page: 10px;
+  --radius-img: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-outside);
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text-main);
+}
+
+/* Topbar */
+.topbar {
+  height: 44px;
+  background: #1a1a1f;
+  display: flex;
+  align-items: center;
+}
+
+.topbar__inner {
+  width: min(var(--frame-width), calc(100% - 40px));
+  margin: 0 auto;
+  font-size: 13px;
+  font-weight: 500;
+  color: #c7c7cf;
+}
+
+/* Página */
+.page {
+  width: min(var(--frame-width), calc(100% - 40px));
+  margin: 18px auto 40px;
+  background: var(--page-bg);
+  border-radius: var(--radius-page);
+  padding: 36px 34px 30px;
+}
+
+/* Seções */
+.section + .section {
+  margin-top: 32px;
+}
+
+/* Eyebrow */
+.eyebrow {
+  margin: 0 0 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-red);
+}
+
+/* Títulos */
+.h1 {
+  margin: 0 0 18px;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.h2 {
+  margin: 0 0 10px;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.h3 {
+  margin: 14px 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Imagens */
+.img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-img);
+}
+
+/* Hero image tem raio um pouco maior */
+.img--hero {
+  border-radius: 18px;
+}
+
+/* Legenda abaixo da imagem principal */
+.caption {
+  margin-top: 12px;
+  font-size: 12px;
+  font-style: italic;
+  line-height: 1.55;
+  color: #52525b;
+  text-align: center;
+}
+
+/* Texto padrão */
+.p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-body);
+}
+
+.p + .p {
+  margin-top: 14px;
+}
+
+.p--small {
+  font-size: 12.8px;
+}
+
+/* Meta (Bom para) */
+.meta {
+  margin-top: 10px;
+}
+
+.meta__label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  display: block;
+}
+
+.meta__list {
+  margin: 0;
+  padding-left: 14px;
+}
+
+.meta__list li {
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Cores dos bullets */
+.taglink--blue {
+  color: var(--blue);
+}
+
+.taglink--pink {
+  color: var(--pink);
+}
+
+.taglink--red {
+  color: var(--red);
+}
+
+.taglink--orange {
+  color: var(--orange);
+}
+
+/* Divider */
+.divider {
+  margin: 20px 0 14px;
+  height: 1px;
+  border: 0;
+  background: rgba(18, 18, 20, 0.12);
+}
+
+/* Parágrafo final */
+.closing {
+  font-size: 12px;
+  line-height: 1.65;
+  color: var(--text-muted);
+  text-align: center;
+  margin: 0;
+}
+
+/* Footer */
+.footer {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.heart {
+  color: #111827;
+}
+
+/* Responsivo */
+@media (max-width: 720px) {
+  .page {
+    padding: 22px 18px;
+  }
+
+  .h1 {
+    font-size: 28px;
+  }
+
+  .h2 {
+    font-size: 22px;
+  }
+}
